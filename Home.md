@@ -1,0 +1,1 @@
+Live demo, docs, etc available here: http://wpexplorer-demos.com/symple-shortcodes/
